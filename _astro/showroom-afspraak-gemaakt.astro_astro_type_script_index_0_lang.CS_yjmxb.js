@@ -1,0 +1,1 @@
+import{n}from"./hulp.BpyOBSLN.js";var t=n(`aa-showroom-klaar`),e=document.querySelector(`[data-gekozen]`);if(e&&t.dag&&t.tijd){let[n,r]=e.querySelectorAll(`span`);n.textContent=t.dag,r.textContent=`om ${t.tijd}`,e.hidden=!1}
