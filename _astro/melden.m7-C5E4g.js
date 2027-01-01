@@ -1,0 +1,1 @@
+function e(e,t={},n=!1){if(!n)try{window.gtag?window.gtag(`event`,e,t):/verstuurd$/.test(e)&&!/niet_/.test(e)&&(window.aaWacht||=[]).push([e,t])}catch{}}function t(e=!1){if(!e)try{window.oaiq?.(`measure`,`lead_created`,{type:`customer_action`})}catch{}}function n(e){try{let t=window.aaHerkomst?.();t&&e.set(`_herkomst`,t)}catch{}}export{t as n,n as r,e as t};
