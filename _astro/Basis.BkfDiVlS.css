@@ -141,6 +141,9 @@ table,tbody,tr,td,tbody th{display:block}thead{display:none}tbody tr{border-bott
 .keur{grid-template-columns:repeat(10,1fr)}.keur div,.keur div:nth-last-child(-n+2){grid-column:span 2}.keur .i{grid-column:span 5}.kol{grid-template-columns:repeat(3,1fr);gap:24px 20px}.kol>div:first-child{display:grid;grid-template-columns:subgrid}.kol>div:first-child>b{grid-column:1/-1}.kol>div:first-child .open{margin-top:0}
 .meerover,.twee{gap:20px 32px}.naast{gap:20px 32px}.naast .kn{margin-top:16px}.naast>img{height:100%;max-height:520px;object-fit:cover}.kaarten{gap:14px}table{font-size:16px}th,td{padding:12px 14px}.album{column-gap:14px}.album li{margin-bottom:14px}.album h3{font-size:16px}.album p{font-size:15px}}
 @media(prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
+/* telefoon: van het kruimelpad alleen de stap terug, anders breekt de laatste naam af */
+@media(max-width:699px){.kruim li:not(:nth-last-child(2)){display:none}.kruim li+li:nth-last-child(2):before,.kruim li:nth-last-child(2):before{content:"‹";margin-right:7px}.kruim a{display:inline-block;padding:7px 12px 7px 0;margin:-7px 0}}
+.op strong{text-wrap:balance}.vast{white-space:nowrap}.onder a{display:inline-block;padding:5px 0;margin:-3px 0}
 /* Kop, menu, cookiemelding en foto-vergroter. Hoort bij Kop.astro, Cookies.astro en scripts/site.js. Komt na site.css. */
 .stil{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
 /* ---- kop ---- */
@@ -161,11 +164,11 @@ header.kop .uit{max-height:var(--mh,calc(100dvh - 78px));overscroll-behavior:con
 @media(max-width:820px){
 header.kop .w{min-height:60px}header.kop .tab{margin-right:22px}.zk{display:none}.menu{text-decoration:none}
 .menu-open,.menu-open body{overflow:hidden}.menu-open .ck{display:none}
-header.kop .uit{height:var(--mh,calc(100dvh - 60px));max-height:none}header.kop .uit .w{padding:14px 18px 100px;min-height:calc(100% + 1px)}
-.mz{display:flex;position:relative;margin-bottom:8px}.mz input{width:100%;min-height:50px;font:600 17px Raleway,sans-serif;color:var(--blauw);background:#fff;border:2px solid var(--rand);border-radius:25px;padding:8px 56px 8px 20px;-webkit-appearance:none;appearance:none}.mz input::placeholder{color:#5a6287;opacity:1}.mz button{position:absolute;right:4px;top:3px;width:44px;height:44px;border:0;border-radius:50%;background:none;color:var(--blauw);display:grid;place-items:center;cursor:pointer}
-.lijst{columns:auto}.lijst>div{padding:0;border-bottom:1px solid var(--rand)}.lijst a.g{display:flex;align-items:center;justify-content:space-between;min-height:50px;padding:6px 2px;font-size:18px}.lijst a.g:after{content:"";flex:none;width:9px;height:9px;margin:-5px 8px 0 12px;border:solid #d9560c;border-width:0 2.500px 2.500px 0;transform:rotate(45deg);transition:transform .15s}.lijst a.g[aria-expanded=true]:after{transform:rotate(-135deg);margin-top:5px}
+header.kop .uit{height:var(--mh,calc(100dvh - 60px));max-height:none}header.kop .uit .w{padding:12px 18px 100px;min-height:calc(100% + 1px)}
+.mz{display:flex;position:relative;margin-bottom:4px}.mz input{width:100%;min-height:50px;font:600 17px Raleway,sans-serif;color:var(--blauw);background:#fff;border:2px solid var(--rand);border-radius:25px;padding:8px 56px 8px 20px;-webkit-appearance:none;appearance:none}.mz input::placeholder{color:#5a6287;opacity:1}.mz button{position:absolute;right:4px;top:3px;width:44px;height:44px;border:0;border-radius:50%;background:none;color:var(--blauw);display:grid;place-items:center;cursor:pointer}
+.lijst{columns:auto}.lijst>div{padding:0;border-bottom:1px solid var(--rand)}.lijst a.g{display:flex;align-items:center;justify-content:space-between;min-height:46px;padding:5px 2px;font-size:18px}.lijst a.g:after{content:"";flex:none;width:9px;height:9px;margin:-5px 8px 0 12px;border:solid #d9560c;border-width:0 2.500px 2.500px 0;transform:rotate(45deg);transition:transform .15s}.lijst a.g[aria-expanded=true]:after{transform:rotate(-135deg);margin-top:5px}
 .lijst ul{padding:0 0 10px}.lijst ul.dichtop{display:none}.lijst li a{display:flex;align-items:center;min-height:44px;padding:4px 0 4px 14px;font-size:16.500px;border-left:3px solid var(--rand)}.uit li a[aria-current]{box-shadow:none;border-left-color:var(--oranje);padding-left:14px}.uit .lijst li.alles{display:block}.lijst li.alles a{font-weight:700}
-.ov{display:grid;grid-template-columns:1fr 1fr;gap:0 18px;border-top:0;padding-top:10px}.ov a,.ov a[aria-current]{display:flex;min-height:46px;box-shadow:none!important}.ov li:first-child{order:9}}
+.ov{display:grid;grid-template-columns:1fr 1fr;gap:0 18px;border-top:0;padding-top:5px}.ov a,.ov a[aria-current]{display:flex;min-height:44px;box-shadow:none!important}}
 @media(max-width:340px){.ov{grid-template-columns:1fr}}
 /* ---- cookiemelding ---- */
 section.ck{max-height:calc(100vh - 16px);max-height:calc(100dvh - 16px);overflow:auto;scrollbar-width:thin}.ck fieldset{min-width:0;display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin:10px 0 6px;font-weight:500}.ck legend{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
@@ -226,8 +229,25 @@ input,textarea,select,button{font-variant-numeric:lining-nums!important}
   outline-offset: 3px;
 }
 
-.gebied[data-astro-cid-fmefnnyi] + .wet[data-astro-cid-fmefnnyi] {
+.reg[data-astro-cid-fmefnnyi] {
+  border-top: 1px solid #ffffff2e;
+  padding-top: 18px;
   margin-top: 0;
+  font-size: 15px;
+  color: #dfe6f5;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 2px 22px;
+}
+
+footer[data-astro-cid-fmefnnyi] > .w[data-astro-cid-fmefnnyi] > .kol[data-astro-cid-fmefnnyi] + .reg[data-astro-cid-fmefnnyi] {
+  margin-top: 26px;
+}
+
+.reg[data-astro-cid-fmefnnyi] + .wet[data-astro-cid-fmefnnyi] {
+  border-top: 0;
+  margin-top: 0;
+  padding-top: 8px;
 }
 
 .lid[data-astro-cid-fmefnnyi] {
