@@ -1,0 +1,3 @@
+# Testversie van de nieuwe website. De echte website is https://www.aaglas.nl
+User-agent: *
+Disallow: /
